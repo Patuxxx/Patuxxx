@@ -1,4 +1,4 @@
-<h1 align="center">Hola, soy Patricio Quijada 👋</h1>
+<h1 align="center">Hola, soy Patricio Quijada </h1>
 <p align="center">
   <b>Estudiante de Ingeniería en Informática · Duoc UC</b><br>
   Desarrollo de software · Calidad · Arquitectura · Datos
