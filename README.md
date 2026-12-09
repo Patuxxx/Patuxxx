@@ -69,4 +69,4 @@ App móvil para registrar la asistencia a clases con código QR.
 ## 📫 Contacto
 
 - 💼 LinkedIn: **https://www.linkedin.com/in/patricioquijada/**
-- ✉️ Correo: **  patricioquijada03@gmail.com**
+- ✉️ Correo:   **patricioquijada03@gmail.com**
