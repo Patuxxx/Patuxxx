@@ -43,8 +43,7 @@ Obtenidas en la carrera de Ingeniería en Informática (certificado emitido el 9
 Aplicación Android de refuerzo matemático para niños de 1.° y 2.° básico. Reconoce la escritura a mano, adapta el nivel de cada niño y funciona sin internet.
 
 - **Tecnologías:** Kotlin · Jetpack Compose · Room/SQLite · WorkManager · ML Kit Digital Ink · Supabase · Gemini API
-- **Mi aporte:** **[COMPLETAR: qué hiciste tú en el proyecto]**
-- **Repositorio:** [fervidalna/kmat](https://github.com/fervidalna/kmat)
+- **Repositorio:** 
 
 ### 📲 Asistencia DUOC
 App móvil para registrar la asistencia a clases con código QR.
@@ -69,5 +68,5 @@ App móvil para registrar la asistencia a clases con código QR.
 
 ## 📫 Contacto
 
-- 💼 LinkedIn: **[COMPLETAR: link]**
-- ✉️ Correo: **[COMPLETAR: correo]**
+- 💼 LinkedIn: **https://www.linkedin.com/in/patricioquijada/**
+- ✉️ Correo: **patricioquijada03@gmail.com**
