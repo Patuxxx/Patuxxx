@@ -43,13 +43,13 @@ Obtenidas en la carrera de Ingeniería en Informática (certificado emitido el 9
 Aplicación Android de refuerzo matemático para niños de 1.° y 2.° básico. Reconoce la escritura a mano, adapta el nivel de cada niño y funciona sin internet.
 
 - **Tecnologías:** Kotlin · Jetpack Compose · Room/SQLite · WorkManager · ML Kit Digital Ink · Supabase · Gemini API
-- **Repositorio:** 
+
 
 ### 📲 Asistencia DUOC
 App móvil para registrar la asistencia a clases con código QR.
 
 - **Tecnologías:** Ionic · Angular · Capacitor
-- **Repositorio:** **[COMPLETAR: link del repo]**
+
 
 ---
 
