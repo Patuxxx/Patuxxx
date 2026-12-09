@@ -16,7 +16,7 @@
 
 Soy estudiante de Ingeniería en Informática en Duoc UC. Me interesa construir software ordenado y bien probado, desde el análisis de requerimientos hasta la entrega.
 
-> ✏️ **[COMPLETAR: una o dos frases tuyas: qué te gusta hacer y qué buscas (por ejemplo, práctica profesional)]**
+
 
 ---
 
